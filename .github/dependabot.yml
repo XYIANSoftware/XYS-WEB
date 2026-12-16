@@ -6,6 +6,12 @@ updates:
     schedule:
       interval: "weekly" # Runs once a week
     ignore:
+      # PrimeReact 11+ and PrimeIcons 8+ moved from MIT to the commercial PrimeUI licence
+      # (free tier needs yearly renewal). Stay on primereact 10.9.x and primeicons 7 (MIT).
+      - dependency-name: primereact
+        versions: ['>=11']
+      - dependency-name: primeicons
+        versions: ['>=8']
       # Ignore specific dependencies or certain versions
       - dependency-name: "react"
         versions:
